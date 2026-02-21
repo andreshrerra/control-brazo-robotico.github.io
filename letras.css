@@ -1,0 +1,37 @@
+@font-face {
+    font-family: "Letra1";
+    src: url("Letras/Fascinate/Fascinate-Regular.ttf") format("truetype");
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "Letra2";
+    src: url("Letras/Fascinate_Inline/FascinateInline-Regular.ttf") format("truetype");
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "Letra3";
+    src: url("Letras/Bricolage_Grotesque/BricolageGrotesque-VariableFont_opsz\,wdth\,wght.ttf") format("truetype");
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "Letra4";
+    src: url("Letras/Fjalla_One/FjallaOne-Regular.ttf") format("truetype");
+    font-weight: 100;
+}
+
+
+@font-face {
+    font-family: "Letra5";
+    src: url("Letras/Limelight/Limelight-Regular.ttf") format("truetype");
+    font-weight: 100;
+}
+
+
+@font-face {
+    font-family: "Letra6";
+    src: url("Letras/Rampart_One/RampartOne-Regular.ttf") format("truetype");
+    font-weight: 100;
+}

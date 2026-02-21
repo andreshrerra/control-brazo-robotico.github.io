@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="letras.css">
+    <link rel="icon" href="Imagenes/robot.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mando brazo robótico</title>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Mando de control del brazo robótico</h1>
+    </div>
+    <div class="menu">
+        <div class="contenedor-imagen">
+            <div class="imagen"></div>
+            <div class="botones">
+                <button class="botones-mando" onclick="connectBLE()">Conectar</button>
+                <button class="botones-mando" onclick="home()">Home</button>
+            </div>
+        </div>
+        <div class="sliders">
+            <div class="sliders-contenedor">
+                <h2>Controles del Brazo</h2>
+
+                <div class="sliders-contenedor-contenedor">
+                    <fieldset class="control">
+                        <legend>Rotación Base</legend>
+                        <button class="botones-angulo">⬅️</button>
+                        <input id = "0" type="range" min="0" max="180" value="90">
+                        <span class="valor" id="valor0"></span>
+                        <button class="botones-angulo">➡️</button>
+                    </fieldset>
+
+                    <fieldset class="control">
+                        <legend>Hombro</legend>
+                        <button class="botones-angulo">⬅️</button>
+                        <input id = "1" type="range" min="0" max="180" value="90">
+                        <span class="valor" id="valor1"></span>
+                        <button class="botones-angulo">➡️</button>
+                    </fieldset>
+
+                    <fieldset class="control">
+                        <legend>Codo</legend>
+                        <button class="botones-angulo">⬅️</button>
+                        <input id = "2" type="range" min="0" max="180" value="90">
+                        <span class="valor" id="valor2"></span>
+                        <button class="botones-angulo">➡️</button>
+                    </fieldset>
+
+                    <fieldset class="control">
+                        <legend>Muñeca</legend>
+                        <button class="botones-angulo">⬅️</button>
+                        <input id = "3" type="range" min="0" max="180" value="90">
+                        <span class="valor" id="valor3"></span>
+                        <button class="botones-angulo">➡️</button>
+                    </fieldset>
+
+                    <fieldset class="control">
+                        <legend>Orientación</legend>
+                        <button class="botones-angulo">⬅️</button>
+                        <input id = "4" type="range" min="0" max="180" value="90">
+                        <span class="valor" id="valor4"></span>
+                        <button class="botones-angulo">➡️</button>
+                    </fieldset>
+
+                    <fieldset class="control">
+                        <legend>Pinza</legend>
+                        <button class="botones-angulo">⬅️</button>
+                        <input id = "5" type="range" min="0" max="180" value="90">
+                        <span class="valor" id="valor5"></span>
+                        <button class="botones-angulo">➡️</button>
+                    </fieldset>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+<script src="js.js"></script>
+</html>
